@@ -1,0 +1,9 @@
+{
+  "document_id": "user_dynamic_customer_policy",
+  "title": "Customer Policy Demo",
+  "source": "user",
+  "user_id": "evaluation_user",
+  "category": "dynamic-evaluation",
+  "date": "2026-05-17",
+  "content": "Customer Policy Demo - Version 1\n\nChinh sach hoan tien hien tai la 7 ngay ke tu ngay thanh toan.\n\nGoi Pro co gia 199.000 dong moi thang.\n\nNhan vien phu trach ho tro khach hang la An.\n\nCam ket SLA cua goi Enterprise la 98,5% uptime moi thang.\n\nTai lieu nay duoc tao de kiem thu Dynamic RAG. Khi co version moi, he thong phai tra loi theo thong tin moi nhat va khong su dung cac gia tri cu trong version 1."
+}
